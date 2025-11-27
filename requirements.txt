@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+langchain
+groq   # OPTIONAL (your LLM provider; can also use OpenAI)
+python-dotenv
